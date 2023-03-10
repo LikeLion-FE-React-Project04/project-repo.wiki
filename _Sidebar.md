@@ -2,7 +2,7 @@
 
 ## [Product Backlog]()
 
-## [코드 컨벤션](https://github.com/LikeLion-FE-React-Project04/project-repo/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B7%9C%EC%B9%99)
+## [Code Convention](https://github.com/LikeLion-FE-React-Project04/project-repo/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B7%9C%EC%B9%99)
 
 ## Progress
 
