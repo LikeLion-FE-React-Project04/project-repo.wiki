@@ -1,7 +1,5 @@
 ## [Home](https://github.com/LikeLion-FE-React-Project04/project-repo/wiki)
 
-## [Product Backlog]()
-
 ## [Code Convention](https://github.com/LikeLion-FE-React-Project04/project-repo/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%AA%A8%EC%9D%8C)
 
 ## Progress
