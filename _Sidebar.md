@@ -9,7 +9,7 @@
 <summary> 😎 스프린트 회고 </summary>
 <div markdown="1">
 
-- [Sprint1](https://github.com/LikeLion-FE-React-Project04/project-repo/wiki/2023%EB%85%84-3%EC%9B%94-14%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
+- [Sprint1(3/10~3/15)](https://github.com/LikeLion-FE-React-Project04/project-repo/wiki/2023%EB%85%84-3%EC%9B%94-14%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 
 </div>
 </details>
